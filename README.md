@@ -55,9 +55,6 @@ Several machine learning models were applied to classify the documents. The **te
 
 ---
 
-## Train/Test Accuracy Comparision
-![Model Comparison](images/models_f1_test_accuracy.png)
-
 ## Conclusion
 
 This project demonstrates the effectiveness of classical machine learning algorithms for **multi-class text classification**. Logistic Regression and Random Forest models performed best in terms of accuracy. Additionally, document clustering highlighted inherent patterns in the text data that can be leveraged for exploratory analysis or unsupervised learning tasks.
